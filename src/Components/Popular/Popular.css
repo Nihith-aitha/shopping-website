@@ -1,0 +1,74 @@
+/*.popular{
+ display:flex;
+ flex-direction: column;
+ align-items: center;
+ gap:10px;
+ height:60vh;
+ margin-bottom: 80px;
+}
+.popular h1{
+  color: #171717;
+  font-size: 50px;
+  font-weight:600;
+
+  
+
+
+}
+.popular hr{
+  width:200px;
+  height:6px;
+  border-radius: 10px;
+  background:#252525;
+  border:none;
+  
+}
+.popular-items{
+  margin-top:50px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding:0 10px;
+  
+  
+}*/
+
+/* Popular.css */
+
+.popular {
+    display: flex;
+    flex-direction: column; /* Stacks h1, hr, and .popular-items vertically */
+    align-items: center;   /* Centers them horizontally */
+    gap: 10px;             /* Space between the h1, hr, and .popular-items container */
+    margin-bottom: 80px;   /* Adds space below the entire popular section */
+    margin-top: 50px;      /* Adds space above the entire popular section, pushing it down from top/previous content */
+}
+
+.popular h1 {
+    color: #171717; /* Dark text color */
+    font-size: 50px; /* Large font size for the heading */
+    font-weight: 600; /* Bold font weight */
+    text-transform: uppercase; /* Makes the text uppercase */
+    /* If you need more space specifically above the h1, you can add margin-top here too: */
+    /* margin-top: 50px; */
+}
+
+.popular hr {
+    width: 200px; /* Width of the horizontal line */
+    height: 6px; /* Thickness of the line */
+    border-radius: 10px; /* Rounded corners for the line */
+    background: #252525; /* Color of the line */
+    border: none; /* Remove default border */
+}
+
+.popular-items {
+    margin-top: 50px; /* Space between the <hr> and the first row of popular items */
+    display: flex;   /* This is KEY: arranges the individual 'Item' components horizontally */
+    gap: 30px;       /* Space between each individual 'Item' component */
+    justify-content: center; /* Centers the items horizontally if they don't fill the entire width */
+    flex-wrap: wrap; /* Allows items to wrap to the next line on smaller screens */
+    padding: 0 10px; 
+}
+
+
+
